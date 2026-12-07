@@ -6,7 +6,7 @@
   "description": "Practical coding problems solved in TypeScript, with tests",
   "scripts": {
     "test": "node --test",
-    "test:folder": "node scripts/test-folder.mjs",
+    "test:folder": "node scripts/run-folder.mjs",
     "test:watch": "node --test --watch",
     "typecheck": "tsc",
     "format": "prettier --write .",
